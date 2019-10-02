@@ -19,4 +19,4 @@ gem install jekyll-seo-tag github-pages
 ## Building
 
 1. `cd website`
-2. `jekyll build`
+2. `bundle exec jekyll build`
