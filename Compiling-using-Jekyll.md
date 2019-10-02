@@ -2,7 +2,13 @@
 
 ## Installing Jekyll
 
-Refere to https://jekyllrb.com/docs/installation/ for instructions on installing Jekyll
+Refer to https://jekyllrb.com/docs/installation/ for instructions on installing Jekyll
+
+1. Install dependencies
+
+```bash
+gem install jekyll-seo-tag github-pages
+```
 
 ## Building
 
