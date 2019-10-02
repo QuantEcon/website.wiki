@@ -7,6 +7,12 @@ Refer to https://jekyllrb.com/docs/installation/ for instructions on installing 
 1. Install dependencies
 
 ```bash
+gem update
+```
+
+if manual install is required
+
+```
 gem install jekyll-seo-tag github-pages
 ```
 
